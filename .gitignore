@@ -15,7 +15,11 @@ dist/
 build/
 *.egg-info/
 
-# Node / Web
+# Node / Web / Local Media Recordings
 node_modules/
 .DS_Store
 Thumbs.db
+*.m4a
+*.wav
+*.mp3
+*.mp4
