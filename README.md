@@ -7,6 +7,7 @@
 [![NVIDIA Nemotron 3.5 Super VL](https://img.shields.io/badge/Model-NVIDIA_Nemotron_3.5_Super_VL-76b900)](https://api.tokenfactory.nebius.com/v1)
 
 - **Live Interactive Control Plane (Zero Login, Hosted Free Through Judging):** https://mrabhigyan.github.io/clawlattice-vl/
+- **Narrated 1080p Demo Video (`01:29`):** https://youtu.be/sjlZEtgbWiE
 - **Author:** Abhigyan Singh (`@mrabhigyan`), Founder of **Indratos®** (https://indratos.com)
 - **License:** Apache License 2.0 (`LICENSE` at repository root; Section 6 Trademarks reserved)
 
